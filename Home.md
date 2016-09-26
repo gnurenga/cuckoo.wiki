@@ -12,7 +12,7 @@ Modules in the task:
 1. A user application
 2. A Library
 
-1. A user application
+#### User application
 
 It should accept Music library pats as command line arguments and
 shows an interactive CLI where user have cli options as
@@ -23,8 +23,7 @@ shows an interactive CLI where user have cli options as
     d.  play prev
     e.  stop
     f. quit
-
-2. A library
+#### A library
 
 This library should be modular user gets which interacts with the
 Audio device to playback a given song.
