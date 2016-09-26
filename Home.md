@@ -7,7 +7,7 @@ play songs.
 
 ## Problem statement 
 
-Modules in the task:
+#### Modules in the task:
 
 1. A user application with interractive CLI
 2. A Library to communicate with audio device
