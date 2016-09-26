@@ -9,8 +9,8 @@ play songs.
 
 Modules in the task:
 
-1. A user application
-2. A Library
+1. A user application with interractive CLI
+2. A Library to communicate with audio device
 
 #### User application
 
