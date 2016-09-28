@@ -27,3 +27,11 @@ shows an interactive CLI where user have cli options as
 
 This library should be modular user gets which interacts with the
 Audio device to playback a given song.
+
+#### Project Outcome
+
+ * Learning software design.
+ * Improving C coding skills.
+ * Learning file operation.
+ * Learning how to access audio device from user space.
+ * 
