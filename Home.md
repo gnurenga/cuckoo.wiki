@@ -34,4 +34,13 @@ Audio device to playback a given song.
  * Improving C coding skills.
  * Learning file operation.
  * Learning how to access audio device from user space.
- * 
+ * Audio Subsystem of Linux
+ 
+#### Reference 
+
+* [Embedded Linux Audio](http://free-electrons.com/doc/embedded_linux_audio.pdf)
+* [Definition related to ALSA] (http://alsa.opensrc.org/)
+* [Linux Audio](http://linux-audio.com/)
+* [How Linux Audio Works](http://tuxradar.com/content/how-it-works-linux-audio-explained)
+* [Gstreamer Wikipedia](https://en.wikipedia.org/wiki/GStreamer)
+* [ALSA Wikipedia](https://en.wikipedia.org/wiki/Advanced_Linux_Sound_Architecture)
